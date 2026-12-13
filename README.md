@@ -123,3 +123,4 @@ Axiom Examine reads what was captured; if the acquisition step did not decrypt t
 Magnet Axiom is a commercial product of Magnet Forensics. Windows, iOS, and Android are trademarks of their respective owners. Feature availability and system behavior vary by Axiom version and license tier.
 
 <!-- m:01f6904309 -->
+
